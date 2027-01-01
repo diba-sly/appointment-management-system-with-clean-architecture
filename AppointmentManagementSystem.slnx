@@ -1,0 +1,31 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AppointmentManagementSystem.Api/AppointmentManagementSystem.Api.csproj" />
+    <Project Path="src/AppointmentManagementSystem.Core/AppointmentManagementSystem.Core.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/" />
+  <Folder Name="/src/Modules/Appointment/">
+    <Project Path="src/Modules/Appointment/AppointmentManagementSystem.Modules.Appointment.Application/AppointmentManagementSystem.Modules.Appointment.Application.csproj" />
+    <Project Path="src/Modules/Appointment/AppointmentManagementSystem.Modules.Appointment.Domain/AppointmentManagementSystem.Modules.Appointment.Domain.csproj" />
+    <Project Path="src/Modules/Appointment/AppointmentManagementSystem.Modules.Appointment.Infrastructure/AppointmentManagementSystem.Modules.Appointment.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Client/">
+    <Project Path="src/Modules/Client/AppointmentManagementSystem.Modules.Client.Application/AppointmentManagementSystem.Modules.Client.Application.csproj" />
+    <Project Path="src/Modules/Client/AppointmentManagementSystem.Modules.Client.Domain/AppointmentManagementSystem.Modules.Client.Domain.csproj" />
+    <Project Path="src/Modules/Client/AppointmentManagementSystem.Modules.Client.Infrastructure/AppointmentManagementSystem.Modules.Client.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Identity/">
+    <Project Path="src/Modules/Identity/AppointmentManagementSystem.Modules.Identity.Application/AppointmentManagementSystem.Modules.Identity.Application.csproj" />
+    <Project Path="src/Modules/Identity/AppointmentManagementSystem.Modules.Identity.Domain/AppointmentManagementSystem.Modules.Identity.Domain.csproj" />
+    <Project Path="src/Modules/Identity/AppointmentManagementSystem.Modules.Identity.Infrastructure/AppointmentManagementSystem.Modules.Identity.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Organization/">
+    <Project Path="src/Modules/Organization/AppointmentManagementSystem.Modules.Organization.Application/AppointmentManagementSystem.Modules.Organization.Application.csproj" />
+    <Project Path="src/Modules/Organization/AppointmentManagementSystem.Modules.Organization.Domain/AppointmentManagementSystem.Modules.Organization.Domain.csproj" />
+    <Project Path="src/Modules/Organization/AppointmentManagementSystem.Modules.Organization.Infrastructure/AppointmentManagementSystem.Modules.Organization.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AppointmentManagementSystem.IntegrationTests/AppointmentManagementSystem.IntegrationTests.csproj" />
+    <Project Path="tests/AppointmentManagementSystem.UnitTests/AppointmentManagementSystem.UnitTests.csproj" />
+  </Folder>
+</Solution>

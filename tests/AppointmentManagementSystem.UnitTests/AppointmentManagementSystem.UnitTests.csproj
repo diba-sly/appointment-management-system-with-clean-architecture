@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="coverlet.collector" Version="6.0.4" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\AppointmentManagementSystem.Core\AppointmentManagementSystem.Core.csproj" />
+    <ProjectReference Include="..\..\src\Modules\Identity\AppointmentManagementSystem.Modules.Identity.Application\AppointmentManagementSystem.Modules.Identity.Application.csproj" />
+    <ProjectReference Include="..\..\src\Modules\Identity\AppointmentManagementSystem.Modules.Identity.Domain\AppointmentManagementSystem.Modules.Identity.Domain.csproj" />
+    <ProjectReference Include="..\..\src\Modules\Organization\AppointmentManagementSystem.Modules.Organization.Application\AppointmentManagementSystem.Modules.Organization.Application.csproj" />
+    <ProjectReference Include="..\..\src\Modules\Organization\AppointmentManagementSystem.Modules.Organization.Domain\AppointmentManagementSystem.Modules.Organization.Domain.csproj" />
+    <ProjectReference Include="..\..\src\Modules\Client\AppointmentManagementSystem.Modules.Client.Application\AppointmentManagementSystem.Modules.Client.Application.csproj" />
+    <ProjectReference Include="..\..\src\Modules\Client\AppointmentManagementSystem.Modules.Client.Domain\AppointmentManagementSystem.Modules.Client.Domain.csproj" />
+    <ProjectReference Include="..\..\src\Modules\Appointment\AppointmentManagementSystem.Modules.Appointment.Application\AppointmentManagementSystem.Modules.Appointment.Application.csproj" />
+    <ProjectReference Include="..\..\src\Modules\Appointment\AppointmentManagementSystem.Modules.Appointment.Domain\AppointmentManagementSystem.Modules.Appointment.Domain.csproj" />
+  </ItemGroup>
+
+</Project>
