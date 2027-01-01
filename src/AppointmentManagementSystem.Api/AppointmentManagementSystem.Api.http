@@ -1,6 +1,55 @@
 @AppointmentManagementSystem.Api_HostAddress = http://localhost:5098
 
-GET {{AppointmentManagementSystem.Api_HostAddress}}/weatherforecast/
+### OpenAPI document
+GET {{AppointmentManagementSystem.Api_HostAddress}}/openapi/v1.json
 Accept: application/json
 
 ###
+
+### Login
+POST {{AppointmentManagementSystem.Api_HostAddress}}/api/identity/login
+Content-Type: application/json
+
+{
+  "email": "employee@example.com",
+  "password": "Employee!123"
+}
+
+###
+
+### Get departments
+GET {{AppointmentManagementSystem.Api_HostAddress}}/api/departments
+Accept: application/json
+
+###
+
+### Get department by ID
+GET {{AppointmentManagementSystem.Api_HostAddress}}/api/departments/1
+Accept: application/json
+
+###
+
+### Get employees
+GET {{AppointmentManagementSystem.Api_HostAddress}}/api/employees
+Accept: application/json
+
+###
+
+### Get employee by ID
+GET {{AppointmentManagementSystem.Api_HostAddress}}/api/employees/1
+Accept: application/json
+
+###
+
+### Get services
+GET {{AppointmentManagementSystem.Api_HostAddress}}/api/services
+Accept: application/json
+
+###
+
+### Get services for a department
+GET {{AppointmentManagementSystem.Api_HostAddress}}/api/services?departmentId=1
+Accept: application/json
+
+###
+
